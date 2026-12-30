@@ -1,0 +1,30 @@
+{
+  "id": "tienda",
+  "label": "Retail store",
+  "version": 1,
+  "units": [
+    "kg",
+    "piece"
+  ],
+  "condition": "ambient",
+  "examples": [
+    {
+      "name": "Rice",
+      "unit": "kg"
+    },
+    {
+      "name": "Can",
+      "unit": "piece"
+    }
+  ],
+  "modules": [
+    "catalog",
+    "inventory",
+    "purchases",
+    "register",
+    "orders",
+    "reports"
+  ],
+  "lotPolicy": "explicit",
+  "pricePolicy": "versioned"
+}

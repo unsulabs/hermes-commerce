@@ -1,0 +1,14 @@
+node_modules/
+dist/
+installer/build/
+.local-data/
+.env*
+*.secret
+*.key
+*.pem
+*.dump
+*.sqlite*
+comercio.json.private
+historical-menu.json
+.DS_Store
+__pycache__/

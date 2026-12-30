@@ -1,0 +1,30 @@
+{
+  "id": "cafe",
+  "label": "Coffee and bulk goods",
+  "version": 1,
+  "units": [
+    "kg",
+    "piece"
+  ],
+  "condition": "ambient",
+  "examples": [
+    {
+      "name": "High-altitude coffee",
+      "unit": "kg"
+    },
+    {
+      "name": "Filter",
+      "unit": "piece"
+    }
+  ],
+  "modules": [
+    "catalog",
+    "inventory",
+    "purchases",
+    "register",
+    "orders",
+    "reports"
+  ],
+  "lotPolicy": "explicit",
+  "pricePolicy": "versioned"
+}

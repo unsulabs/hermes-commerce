@@ -1,0 +1,18 @@
+plugins:
+  enabled:
+    - hermes-comercio
+tools:
+  tool_search:
+    enabled: "off"
+    defer: []
+platform_toolsets:
+  cli: [hermes_comercio, no_mcp]
+  desktop: [hermes_comercio, no_mcp]
+  tui: [hermes_comercio, no_mcp]
+  gateway: []
+  acp: []
+agent:
+  disabled_toolsets: [terminal, file, browser, web, code_execution, delegation, cronjob, computer_use, skills]
+memory:
+  memory_enabled: false
+  user_profile_enabled: false

@@ -1,0 +1,876 @@
+{
+  "files": [
+    {
+      "bytes": 160,
+      "path": ".gitignore",
+      "sha256": "1d29cdeb0acbf1ea82c0ed06da9a805d620c2f4f0b142e1d4675172061f86bb4"
+    },
+    {
+      "bytes": 1850,
+      "path": ".hermes.md",
+      "sha256": "a1eabf42c33fe8e184b88334bfd2bc1b5654af089604b6993e84b0905950d190"
+    },
+    {
+      "bytes": 1324,
+      "path": "CONTRIBUTING.md",
+      "sha256": "5a92a1d89e541f0b06a8e53852e81f2c147864b25139ce399cc0599f79da82d9"
+    },
+    {
+      "bytes": 1070,
+      "path": "LICENSE",
+      "sha256": "33a9689bedbf267bd328db0e7bd68780e916b956130e5989853fd33a23976bab"
+    },
+    {
+      "bytes": 2577,
+      "path": "MOBILE.md",
+      "sha256": "4dc99145d96cb515bca5d10eef225d8eee046e97c0370a92bc14ca29e0ad1649"
+    },
+    {
+      "bytes": 3375,
+      "path": "README.md",
+      "sha256": "5bdcf2954152b1692c36cd4fd9f0f731b4b5b3a2a8745fd7abb672ca4d344175"
+    },
+    {
+      "bytes": 1045,
+      "path": "SECURITY.md",
+      "sha256": "da80a6b80f195369dd5dfa431589ced6e76afc06c9a5155fcf31a7ad10f7de08"
+    },
+    {
+      "bytes": 4602,
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "80554119106a558e892b58064acfff5df2d5561898a426db52dbcd57af31a731"
+    },
+    {
+      "bytes": 471,
+      "path": "apps/api/package.json",
+      "sha256": "c72b9732ed8e66d1d4274a02c92ebc56664389619761125cb5674a865f539f85"
+    },
+    {
+      "bytes": 5472,
+      "path": "apps/api/src/backup.js",
+      "sha256": "8dccc90ae0aaa0ecf77fb20651a259e9ff5f1f24fc8175284cba39b06c889162"
+    },
+    {
+      "bytes": 21448,
+      "path": "apps/api/src/catalog.ts",
+      "sha256": "84cec2bca2913774a27bb607606c5571a387fd6d3b9235ac16d0a8291808947c"
+    },
+    {
+      "bytes": 258,
+      "path": "apps/api/src/comercio.ts",
+      "sha256": "9f1e3109ac06afec218fe566ea5183e0c128f0629cb38fd9a62c8d0c6433a9e1"
+    },
+    {
+      "bytes": 15472,
+      "path": "apps/api/src/commerce-media.js",
+      "sha256": "4a2c6973f2922c48b1f9218cd8cee646619969bc4b469dac9f6ed75a2dca2159"
+    },
+    {
+      "bytes": 19041,
+      "path": "apps/api/src/commerce-recovery.js",
+      "sha256": "ac24910dacc770301f62a7f9389d8db88e8f0bce06c1213e251e1859d3187b9b"
+    },
+    {
+      "bytes": 6508,
+      "path": "apps/api/src/commerce-schedule.js",
+      "sha256": "57581ecd82348c0332e7e19d61b79f3b5ad631bac9eb1e74033e0d3b19809543"
+    },
+    {
+      "bytes": 23586,
+      "path": "apps/api/src/commerce-service.js",
+      "sha256": "d1359fba1834c385289cf5c3fbc53d357acdf2a41a6bb5a0c26dc5780507b61a"
+    },
+    {
+      "bytes": 6934,
+      "path": "apps/api/src/commerce-vault.js",
+      "sha256": "2078eec0109186135b8ba8a71c4f6fa463dc07fdb7dbeed8d7b9fb0d513805bb"
+    },
+    {
+      "bytes": 7894,
+      "path": "apps/api/src/commerce-wal.js",
+      "sha256": "7af1c123f53f10cfa6765076f108d7d26bba6b28419edb16ec49173e5e4c404b"
+    },
+    {
+      "bytes": 6142,
+      "path": "apps/api/src/customers.js",
+      "sha256": "5551b24608d360ac17fdb9624914066c64a903a7ff014b20c6807a6cb43241ff"
+    },
+    {
+      "bytes": 6150,
+      "path": "apps/api/src/database.ts",
+      "sha256": "f79b6ee5f3aec7e12e554a8ddf413dbc4692a15be6944b8af2c96d97f52c986e"
+    },
+    {
+      "bytes": 7572,
+      "path": "apps/api/src/delivery.js",
+      "sha256": "0d48b8e9dd6574a17721a87699dda02654fa0be7ea2c8159b04376b43065264f"
+    },
+    {
+      "bytes": 8538,
+      "path": "apps/api/src/documents.ts",
+      "sha256": "0c05a73b0e33124227c036d08c69a4544fcdcb0544761296685fc744fad70deb"
+    },
+    {
+      "bytes": 23525,
+      "path": "apps/api/src/inventory.ts",
+      "sha256": "21d92c13fb77738d418d4324bef7bb78e4b5083d44b60c4837e257ff2bf6c671"
+    },
+    {
+      "bytes": 14002,
+      "path": "apps/api/src/onboarding.js",
+      "sha256": "8727fd533b83ee0178f4effa64e9608d9cc3e6f8e89ea142b40b1d88fe398ecc"
+    },
+    {
+      "bytes": 12783,
+      "path": "apps/api/src/operations.ts",
+      "sha256": "acf8a0b8aefb293926c67a3d2c0ef8435e41a90c6408ac2eeb49259fc1fa6f62"
+    },
+    {
+      "bytes": 3943,
+      "path": "apps/api/src/operators.js",
+      "sha256": "a3a51ea62d7a0eb9c68687e2e00ea9955358cf679d7c076d85f1c8c65e8ad5e8"
+    },
+    {
+      "bytes": 5001,
+      "path": "apps/api/src/orders.js",
+      "sha256": "31b777e2eb1927bb2f97dfdd97348141bbb1d385699edc85e927c6b3d6047a96"
+    },
+    {
+      "bytes": 6635,
+      "path": "apps/api/src/pages.ts",
+      "sha256": "1c33b421c912e93f02d2199c6a17f2094b8d74c11c9aae3dfa4849061f5d4474"
+    },
+    {
+      "bytes": 12381,
+      "path": "apps/api/src/purchases.js",
+      "sha256": "5cb310e495df201ed6afd12100b1d0eedb4a4213dd98ad5f924e35e4098d6cf1"
+    },
+    {
+      "bytes": 6266,
+      "path": "apps/api/src/readings.ts",
+      "sha256": "42a513e8b2d34f2aff54e2195382be406abdd1f503aa41ffb1935996dafffbb9"
+    },
+    {
+      "bytes": 9152,
+      "path": "apps/api/src/recipes.ts",
+      "sha256": "210484f17058fa0fd917d412a6609ebe6108a3f7a58fa3285c2f9f76ce112ac0"
+    },
+    {
+      "bytes": 5045,
+      "path": "apps/api/src/recovery-status.js",
+      "sha256": "beaf1e3896fbfec800870100971e6047ce23fc9b5659c1e9112d108704fd8ecf"
+    },
+    {
+      "bytes": 3386,
+      "path": "apps/api/src/recovery.ts",
+      "sha256": "7a46724cd8d24c26446da4957860bdc288fb0036cbd6d0853cf9160e33abc11f"
+    },
+    {
+      "bytes": 60349,
+      "path": "apps/api/src/register.js",
+      "sha256": "f77cff6b4807bd227f19a32718b97ff80959ed2c4de2d178dcf44f3f862b9ed2"
+    },
+    {
+      "bytes": 4397,
+      "path": "apps/api/src/registers.js",
+      "sha256": "4242129016365eb119aebab3aff369ae9dd1f3bc836b12d0c9b70f39d163fc06"
+    },
+    {
+      "bytes": 9525,
+      "path": "apps/api/src/reports.js",
+      "sha256": "3ac2e6d521197ca5384cf62ced3289c021ca38064753cc69b48fd17ba2c07229"
+    },
+    {
+      "bytes": 10875,
+      "path": "apps/api/src/routines.js",
+      "sha256": "64d6dc35673b6d6702798aba72906286fca204e51a9081c2ad7781a43ac93656"
+    },
+    {
+      "bytes": 3167,
+      "path": "apps/api/src/source-policy.ts",
+      "sha256": "a7178da94a6a83c0daaa2d6d53843a79ec14a773f54750227cc6a047f63eaf2b"
+    },
+    {
+      "bytes": 23232,
+      "path": "apps/api/src/stock-movements.ts",
+      "sha256": "57c8bfff1a7f6f56be501ce7c3befdd4651950e0017dea0a4c39ccb0f25a8474"
+    },
+    {
+      "bytes": 14507,
+      "path": "apps/api/src/transformations.ts",
+      "sha256": "34bf1bf235a1109d925ecd20724b37b1b984c87e28a5b2f342841fd7f71426a9"
+    },
+    {
+      "bytes": 211,
+      "path": "apps/api/tsconfig.json",
+      "sha256": "17d7d95958dbfe25c3e7c96d7f65cc970139a731381081728d3001ce7c27c51e"
+    },
+    {
+      "bytes": 1153,
+      "path": "db/hermes-grants.sql",
+      "sha256": "cd6aada720b2d8d6ecdbc31ce4bec3a83a4c2b05dd0d11153a94fa16cc6c7a0f"
+    },
+    {
+      "bytes": 5651,
+      "path": "db/migrations/001_foundation.sql",
+      "sha256": "3aad058e966fcb58af4610b67db6dbbe5da6c1060e40a5cde77485d37c988300"
+    },
+    {
+      "bytes": 2361,
+      "path": "db/migrations/002_identity.sql",
+      "sha256": "5ba53a6e091dc58b241445c9dd5a774496d213515ea8b9949214a714b4ae7f64"
+    },
+    {
+      "bytes": 2776,
+      "path": "db/migrations/003_catalog.sql",
+      "sha256": "e527d43e44886fca982a5321f540432b6b6e8d555c58611bac8d602ea3d21f25"
+    },
+    {
+      "bytes": 4060,
+      "path": "db/migrations/004_inventory.sql",
+      "sha256": "652d440f822c09a8e70aaf95dc1a7bb061825d2ed96db3edfa039c31ee461c02"
+    },
+    {
+      "bytes": 2245,
+      "path": "db/migrations/005_transformations.sql",
+      "sha256": "ae7db9b31cff586f6f5290c624d6be1aeec8316913960affd0cba514a95d7a1f"
+    },
+    {
+      "bytes": 2390,
+      "path": "db/migrations/006_recipes.sql",
+      "sha256": "f29e7e1cacbf973592d9bc9472a2594a0132297a3f786adc0ac4b14e408c9940"
+    },
+    {
+      "bytes": 3674,
+      "path": "db/migrations/007_stock_movements.sql",
+      "sha256": "f794775865e5f6bcc3a5de83a37f861bc5c962e4f4b23ffae8c72a717ffb5949"
+    },
+    {
+      "bytes": 1590,
+      "path": "db/migrations/008_documents.sql",
+      "sha256": "92cefa77b87a03e445baad548b25e3c14bbecda741bbb1cdb8cfa4b4d5d8900a"
+    },
+    {
+      "bytes": 2558,
+      "path": "db/migrations/009_checkout.sql",
+      "sha256": "63a4750d781e2c1056e256948352afb4d82ad7a4c03480320d641ef836875221"
+    },
+    {
+      "bytes": 876,
+      "path": "db/migrations/010_document_readings.sql",
+      "sha256": "f43d3a3b5a69406adcd79c64d43b157ef9a420b10c7b4bc7a5978a47a1819b51"
+    },
+    {
+      "bytes": 2148,
+      "path": "db/migrations/011_purchases.sql",
+      "sha256": "d058b2a5706d3cd6900e37ca7a534253fd54f8f7e1c7e5c5a7d4044f74ceb419"
+    },
+    {
+      "bytes": 2005,
+      "path": "db/migrations/012_piece_sales.sql",
+      "sha256": "216cae11f39fff6db2ec7e15e1264b230669697283b39d29a49c51f2cb293923"
+    },
+    {
+      "bytes": 3523,
+      "path": "db/migrations/013_piece_inventory.sql",
+      "sha256": "775c01532c2dcd20fc28e01cda9d5e9e2493a06c1217bbb91b20f1a003f7dc7b"
+    },
+    {
+      "bytes": 1331,
+      "path": "db/migrations/014_comercio.sql",
+      "sha256": "69adb8168376eec08116dd620eb49f698f670893ea69138dae326801cfca6694"
+    },
+    {
+      "bytes": 2966,
+      "path": "db/migrations/015_registers.sql",
+      "sha256": "fed9986729ded1d8400d9140a1a2512888c6a18002b8e4408e0d10e0c16b4c42"
+    },
+    {
+      "bytes": 680,
+      "path": "db/migrations/016_customers.sql",
+      "sha256": "5d17d964d5809e5cd8aeaf93554e4bec5c050c7151aa6aae52e518d906e54ddb"
+    },
+    {
+      "bytes": 480,
+      "path": "db/migrations/017_delivery.sql",
+      "sha256": "28223cb1b22f0edeb5a2e316ab30642242a39c531a9150768e3b2b96dd308eb2"
+    },
+    {
+      "bytes": 1434,
+      "path": "db/migrations/018_onboarding.sql",
+      "sha256": "0ea93ad16b46decaed2529e4b3895190e4072179c24c532ad5db5367f2cfe13a"
+    },
+    {
+      "bytes": 500,
+      "path": "db/migrations/019_routines.sql",
+      "sha256": "8ba80f6d78f36b937668c55ba3425ce53ca87124a11cf1cd70852636868c35e6"
+    },
+    {
+      "bytes": 2004,
+      "path": "db/migrations/020_customer_retention.sql",
+      "sha256": "5e694f4439bb659fef07d3352a582b38f24f0a7e88465bcd0c630ccb47ff3486"
+    },
+    {
+      "bytes": 456,
+      "path": "db/migrations/021_ticket_archive.sql",
+      "sha256": "6a2c64990ebafaf6c57f3593dc3489c5e9cd6f72da9c18c13d85b798ee517933"
+    },
+    {
+      "bytes": 3482,
+      "path": "db/runtime-grants.sql",
+      "sha256": "9264fc2a6c70495c1f2aeee49403c53f1c48c2046173bd74b898689410075601"
+    },
+    {
+      "bytes": 6583,
+      "path": "iniciar.sh",
+      "sha256": "0264d011a3edc42c79900a532882b7fe84260eb0f16545f5f4a7fb7af3350c36"
+    },
+    {
+      "bytes": 21265,
+      "path": "installer/README.md",
+      "sha256": "64253a5f3ee36264be581adfe3fde1c1fc55998d818b753acd8f4a59760ba9e9"
+    },
+    {
+      "bytes": 5620,
+      "path": "installer/archive.go",
+      "sha256": "229480fdebdf089fd641336eb42dad0e2f325efaf1d430edfb25543ce3254da3"
+    },
+    {
+      "bytes": 1422,
+      "path": "installer/archive_test.go",
+      "sha256": "924aeef00e4e83efea76b4edfe76c79b2ba79bfcea745ef1df620f54605de09f"
+    },
+    {
+      "bytes": 298,
+      "path": "installer/build.sh",
+      "sha256": "7bf60c3e7a0c494aead531983bdd134e897d14e0c1ba4971d0d8427d0792205e"
+    },
+    {
+      "bytes": 6337,
+      "path": "installer/cache.py",
+      "sha256": "945be4a8372d1bfb5b4ebb3e4b2b7409c34806e6e007116dbde58ecaf10044b6"
+    },
+    {
+      "bytes": 2568,
+      "path": "installer/care.go",
+      "sha256": "5399a7fbac32b2e2d7de1769dc5dbfdd6e7c6345718d210b003eb4fcc8871ebe"
+    },
+    {
+      "bytes": 3582,
+      "path": "installer/care_test.go",
+      "sha256": "025c07abdfb12915c9683d436cbae03a4fcace74c1ac0a6c46a58ec13c410db2"
+    },
+    {
+      "bytes": 2180,
+      "path": "installer/cmd/lab-release/main.go",
+      "sha256": "9a19c198be56dc0c1b013dcff36f39a079e3161360f974d9c6fc6b4f93f2705a"
+    },
+    {
+      "bytes": 686,
+      "path": "installer/cmd/verify-lab/main.go",
+      "sha256": "ab7a3219239911bf014ec6c59e3005fb47a78299ad326f54dc5486449951dd71"
+    },
+    {
+      "bytes": 8774,
+      "path": "installer/cuidados.py",
+      "sha256": "89120197687e1fba38fad524bbf811bd60bb2ef655bf83cb1323a6f31156c20c"
+    },
+    {
+      "bytes": 1510,
+      "path": "installer/detect.py",
+      "sha256": "3b3109bbdc27bd0c9de6971b92ef644d5d23304b2c8eefe46bb0d8d82441c30b"
+    },
+    {
+      "bytes": 2830,
+      "path": "installer/engine.py",
+      "sha256": "a93cdb2f7058f11c525c0b17d95c512dbbb65797c24672ebadf4594309e185b3"
+    },
+    {
+      "bytes": 9382,
+      "path": "installer/ensayo.py",
+      "sha256": "2ea6dcf92bdb6da5534c35dd1c7ec03cfbcf1f82fbc09cbbf5574e6a53d0e0e0"
+    },
+    {
+      "bytes": 4408,
+      "path": "installer/entry/__init__.py",
+      "sha256": "d018980fc1e718483830ffa6928385214d09244eceef35693c2cbc800e0fe3dd"
+    },
+    {
+      "bytes": 177,
+      "path": "installer/entry/plugin.yaml",
+      "sha256": "9ecf322dbd14873b17eea43c80e05b1caa5feb00dcc1cd0e4fdedfbbd4b690d5"
+    },
+    {
+      "bytes": 4865,
+      "path": "installer/escritorio.mjs",
+      "sha256": "2c6270f036a0d050cf54451c64b55a864e0a02685cb14f3154b43fbc0628f82b"
+    },
+    {
+      "bytes": 9349,
+      "path": "installer/flash.py",
+      "sha256": "6ab278d0741599c5c5d42ab77b7574c8f1cebff040427663b63e7a2629c38487"
+    },
+    {
+      "bytes": 32,
+      "path": "installer/go.mod",
+      "sha256": "d538eb3372d289d9ae88839f986c95dc670b05a2e73ef0b6df8e871d2526e1aa"
+    },
+    {
+      "bytes": 234,
+      "path": "installer/guard.sh",
+      "sha256": "ae301f7932b1097f5fe15dcf240470f10159e305a01c3d76d98c9bbb4aeefffb"
+    },
+    {
+      "bytes": 6775,
+      "path": "installer/internal/bundle/bundle.go",
+      "sha256": "4b90c133102fe2d4a93a46e8978553cb5ae9f2f2db9242234845ca5f23801348"
+    },
+    {
+      "bytes": 2020,
+      "path": "installer/internal/bundle/bundle_test.go",
+      "sha256": "fc18d67e7be069ce99dc1dd142f82f7fc4b08669f6119156b41dd354d6e6468f"
+    },
+    {
+      "bytes": 3870,
+      "path": "installer/internal/bundle/engine.go",
+      "sha256": "002e3b393b028078340918261dbe86005212a895abf55be7dfcb4dfa16a6fc2a"
+    },
+    {
+      "bytes": 2005,
+      "path": "installer/internal/bundle/engine_test.go",
+      "sha256": "8d52a096feea3930ef89e2ae940f5f9d7acb7b09c5e10459f733dff341fe76db"
+    },
+    {
+      "bytes": 1323,
+      "path": "installer/internal/bundle/fetch.go",
+      "sha256": "2bf74ad5aeedbb2833ed0de92a71bc65dcef0577fdf62165969b41d9ac7157d2"
+    },
+    {
+      "bytes": 1076,
+      "path": "installer/internal/bundle/fetch_test.go",
+      "sha256": "edfd743dc8c412d0698403bcb502d2cdc2cf815021b356a9d4576d64c8a1c4fe"
+    },
+    {
+      "bytes": 7322,
+      "path": "installer/lab.go",
+      "sha256": "7b4701e949d70f4da9299353e20491695743cbe66964307f5f3d1a39ad6d273c"
+    },
+    {
+      "bytes": 25291,
+      "path": "installer/lab.py",
+      "sha256": "f6f680a1772097eab60ab17964e4a2fcef5070f329b784af59dccc3acdef6f5b"
+    },
+    {
+      "bytes": 2362,
+      "path": "installer/lab.sh",
+      "sha256": "23e9ce13e35e0a28f3a3ab8ae3745ff7c04c2c08bdd8a5ff13b98bb654a4148b"
+    },
+    {
+      "bytes": 2261,
+      "path": "installer/lab_test.go",
+      "sha256": "1990c8ddd0811425aa011982934b269d431822104cc0c0d7aef5f91bca2d5e57"
+    },
+    {
+      "bytes": 2322,
+      "path": "installer/login_test.py",
+      "sha256": "dcafde62b06f0b7761f685fc5d7290ba6cddb3a2793bc7ad7639e5115a9bbf30"
+    },
+    {
+      "bytes": 5384,
+      "path": "installer/mac/Install.m",
+      "sha256": "7a7898ed86e7f7e409bcfca525ec282f512f2f8de438a2e6cf73ec813d770205"
+    },
+    {
+      "bytes": 1169,
+      "path": "installer/mac/setup.sh",
+      "sha256": "4e2f26c06479cf4b3046df78409282317735fcbcab7b1e7e269ba2f345d82806"
+    },
+    {
+      "bytes": 3963,
+      "path": "installer/main.go",
+      "sha256": "1dfce4e8b335c6982c23dfea7788426756958ba8f5d8daaa35de40f041aed9e6"
+    },
+    {
+      "bytes": 8155,
+      "path": "installer/native_care.py",
+      "sha256": "f0b9309ab32f0ac5f99f0896da053067d8f61c8ead810d36c6c51dd7c74f76ca"
+    },
+    {
+      "bytes": 9075,
+      "path": "installer/native_profile.py",
+      "sha256": "ac56d34893df74a50cef5c40e6d1e5bf8cdc43916b313b2422463223e13689c0"
+    },
+    {
+      "bytes": 9807,
+      "path": "installer/native_service.py",
+      "sha256": "bd77b3892086c0a52350fd3aefdcf8faf08823c6e866c49e7142b517d8551c8d"
+    },
+    {
+      "bytes": 4434,
+      "path": "installer/openai_chat.py",
+      "sha256": "2760248182db9c81ffb8c72e08ed1035b265fe86ab82a6026b0d395cf9921cdb"
+    },
+    {
+      "bytes": 6650,
+      "path": "installer/postgres.go",
+      "sha256": "7c815f6b2a96af5a922b63a7650f0827ec802c92a3519dd80be5c3d2448702aa"
+    },
+    {
+      "bytes": 3615,
+      "path": "installer/postgres_test.go",
+      "sha256": "021ced7fa900e540db10d010b7646811c5fef1cda32d6ea87ef9413f443b777a"
+    },
+    {
+      "bytes": 5814,
+      "path": "installer/preflight.go",
+      "sha256": "c8cee7d19dd75aabb98580605a8a6dc5b81c7ba83075a7a0e60dd18bc2da7a40"
+    },
+    {
+      "bytes": 4945,
+      "path": "installer/profile.go",
+      "sha256": "e6d84f96f33d6c7244c23e2410ab616d126e9d33534cad96b8f5e3706e38b7b8"
+    },
+    {
+      "bytes": 7534,
+      "path": "installer/recibir.py",
+      "sha256": "d1f406ff7114530df5de57e1e5b551992e4b3b66a1d22c77762c269eeab9a2e1"
+    },
+    {
+      "bytes": 9872,
+      "path": "installer/recovery.go",
+      "sha256": "d3af5286268ef3d00c190f146f8a5932a8b4d14223ff6548e048aafa2858b2c1"
+    },
+    {
+      "bytes": 4385,
+      "path": "installer/recovery_test.go",
+      "sha256": "00beb4bcbe4958ab535955f4e6faf10f3444617cd06e474f69288e618097fec0"
+    },
+    {
+      "bytes": 4139,
+      "path": "installer/resume_test.go",
+      "sha256": "6c93eb93480ca2119d7f37b7e6378af633250f09c215ad4481b640392d93d79d"
+    },
+    {
+      "bytes": 2981,
+      "path": "installer/retire.go",
+      "sha256": "d0b7f1c11733b83eb479b0e4015496be7e1baddf433bcef04d8fb4e501021aab"
+    },
+    {
+      "bytes": 6853,
+      "path": "installer/revisions.go",
+      "sha256": "39e45a69889711c09bcb75d138e5b46fb8d31428d490ae0e4d0ac5e9f08eb215"
+    },
+    {
+      "bytes": 12398,
+      "path": "installer/rutina.py",
+      "sha256": "4a62e6694b52da8f3dbc57808371978152676cae2d6d37209d81db7627aeb317"
+    },
+    {
+      "bytes": 8377,
+      "path": "installer/service.go",
+      "sha256": "35be6fec502683045e3c9800335568402efb87ea8195292cd4147c15547aa77b"
+    },
+    {
+      "bytes": 1974,
+      "path": "installer/session.go",
+      "sha256": "3a52fb1f6c2d578b3819a18648ef92b45b68fbdc94498f8cfb8cb361fdc214fe"
+    },
+    {
+      "bytes": 8674,
+      "path": "installer/smoke.py",
+      "sha256": "97aa2200bff7f71753d5ce1cc793f2f82265763e0f01d4f7952e93933c2e135f"
+    },
+    {
+      "bytes": 689,
+      "path": "installer/smoke.sh",
+      "sha256": "ecd8e1f1e61f6162f25d5dac890fe25d6d6f64478e56d7eb138219594f2fe3ee"
+    },
+    {
+      "bytes": 1942,
+      "path": "installer/stop_trial.py",
+      "sha256": "ca6089a534781402a90a282876047b9d81c099509acad3d8e7e319b655bb821c"
+    },
+    {
+      "bytes": 56863,
+      "path": "package-lock.json",
+      "sha256": "bc83dd3424b17ee6aa6fc70ece218660bd6c2cbef7590026bf7e95e17f487a7d"
+    },
+    {
+      "bytes": 594,
+      "path": "package.json",
+      "sha256": "21032ad97dbd1712104b847951ef1e259a422d0a58c77c89c2590508f52d4c5b"
+    },
+    {
+      "bytes": 2117,
+      "path": "packages/contracts/comercio.json",
+      "sha256": "f8065efe7b3831fdecac56e0a451508d74971f7bf79d8a58878a15447be40bee"
+    },
+    {
+      "bytes": 328,
+      "path": "packages/contracts/package.json",
+      "sha256": "6835b0073fef359a2501befac3858d5dfc29f571238452006d016bcac0ef1023"
+    },
+    {
+      "bytes": 4198,
+      "path": "packages/contracts/src/comercio.ts",
+      "sha256": "aaa3a3280c4471ff1ff70ee27bf41ec5d34dcd600f583999381129268226745d"
+    },
+    {
+      "bytes": 1941,
+      "path": "packages/contracts/src/index.ts",
+      "sha256": "cba4b03f429375932a8d936daf433e909ac79c1884543ee42e361aacd4b0f90f"
+    },
+    {
+      "bytes": 129,
+      "path": "packages/contracts/tsconfig.json",
+      "sha256": "f0b29eb4cf66109ddaa38cf326692a9db2a6109e68a2709ec214f9a3fb700a2c"
+    },
+    {
+      "bytes": 326,
+      "path": "packages/domain/package.json",
+      "sha256": "8c56a6a4bb5988275e8248dbd9b2b19baa1d1b401122f4b2e134212351c73e16"
+    },
+    {
+      "bytes": 10539,
+      "path": "packages/domain/src/index.ts",
+      "sha256": "56944f9da89e2afa1aceda43d34e37be9c41f92c5ca9df14426eef21e7a13409"
+    },
+    {
+      "bytes": 135,
+      "path": "packages/domain/tsconfig.json",
+      "sha256": "65830141c9e37d6d5a604ae796c5fe8b9258040f9e1f29547c0b238829b989d6"
+    },
+    {
+      "bytes": 2181,
+      "path": "perfil/SOUL.md",
+      "sha256": "c8f674149b0525061131eb41f0fae49140b669649b3f3c6cd2457b491f50cb9d"
+    },
+    {
+      "bytes": 423,
+      "path": "perfil/config.yaml",
+      "sha256": "c052ab9ec2594f30c30c3004bf9a51ef6880dbecd197893080f2be01467ce9d7"
+    },
+    {
+      "bytes": 235,
+      "path": "perfil/distribution.yaml",
+      "sha256": "2daf79b281b5a85f91a097fd28738db762eb7b0644c7f874b4010634ea267525"
+    },
+    {
+      "bytes": 2631,
+      "path": "perfil/skills/comercio-alta/SKILL.md",
+      "sha256": "45fe9409c5a47643c52d587208fa4b81c834ec87862a44f9877d3ff3a5ee6bef"
+    },
+    {
+      "bytes": 486,
+      "path": "perfil/skills/comercio-apertura/SKILL.md",
+      "sha256": "efa74e11b0cc798f74fc088471c5720ed2bc7b3ec64b1b669d51b399e330450f"
+    },
+    {
+      "bytes": 1514,
+      "path": "perfil/skills/comercio-catalogo/SKILL.md",
+      "sha256": "c6445753d1d154316791a89bff7d2e7f3bc935dc9d018c6bbe17529d2694ce3b"
+    },
+    {
+      "bytes": 529,
+      "path": "perfil/skills/comercio-cierre/SKILL.md",
+      "sha256": "541ae5a85925428363d621b7c9ea1fe48359084a9c98c5511b9335e84571d218"
+    },
+    {
+      "bytes": 494,
+      "path": "perfil/skills/comercio-informes/SKILL.md",
+      "sha256": "7c7e57a6fd51be5accaea328dce216ffd3f266358984c859ee0d9a7466992578"
+    },
+    {
+      "bytes": 565,
+      "path": "perfil/skills/comercio-inventario/SKILL.md",
+      "sha256": "7129839eab4f26d94d86a360e03d04b56e5ce8079aed4cca431ff3cafda2b0c5"
+    },
+    {
+      "bytes": 549,
+      "path": "perfil/skills/comercio-pedidos/SKILL.md",
+      "sha256": "2b130e3992444836d48f44efdb8d86d17230a1c47f28217e6bb5689d86adced9"
+    },
+    {
+      "bytes": 517,
+      "path": "perfil/skills/comercio-produccion/SKILL.md",
+      "sha256": "ec8cc2bf634d982b43b2aa89fd392bb5b532b599ec8d12f23353f5fe09267f19"
+    },
+    {
+      "bytes": 576,
+      "path": "perfil/skills/comercio-recepcion/SKILL.md",
+      "sha256": "8e7c921d7fa8b00a12bb5da1e9bab51600a9aa12bf1b3d39e670a3bb2f0e62a2"
+    },
+    {
+      "bytes": 547,
+      "path": "perfil/skills/comercio-recuperacion/SKILL.md",
+      "sha256": "3a7013fa31aeb9fa552fabf7cd4fd63cffe88d974415fb36335defbe44b20af2"
+    },
+    {
+      "bytes": 1610,
+      "path": "perfil/skills/comercio-venta/SKILL.md",
+      "sha256": "766d659f30093750e4c3f263e329a2d4ea6c3466b0b512132d6308b49001bde4"
+    },
+    {
+      "bytes": 546,
+      "path": "perfil/skills/comercio-verificacion/SKILL.md",
+      "sha256": "ed53c389846ceb67fe29a6bfbf7b96c6a299db12e6bc9df928f86eaf0841d2de"
+    },
+    {
+      "bytes": 456,
+      "path": "plantillas/cafe/giro.json",
+      "sha256": "68ea5a84481d76f989f3d3259b618889a5bb91f867dbf47dd99fb8b3f9bbd322"
+    },
+    {
+      "bytes": 432,
+      "path": "plantillas/carniceria/giro.json",
+      "sha256": "5e05a6a223ad2cbd5bb1ee868a3eccea3a84c8dff483763cbcafe8a2b11e01b5"
+    },
+    {
+      "bytes": 430,
+      "path": "plantillas/tienda/giro.json",
+      "sha256": "957a4ec6d74156c293c483e831beff689c9a5a88526d9733e756bc915dfd1475"
+    },
+    {
+      "bytes": 11577,
+      "path": "plugins/hermes-comercio/__init__.py",
+      "sha256": "950f762af87a92a372ac5ec714017af7728dc7e4831b96e2827d171fdb9e48be"
+    },
+    {
+      "bytes": 31764,
+      "path": "plugins/hermes-comercio/catalog_import.py",
+      "sha256": "a26e41c034b05625154f6f34cc21f9fdccb8db62105001c6708faa8c6b8369e0"
+    },
+    {
+      "bytes": 2794,
+      "path": "plugins/hermes-comercio/client.py",
+      "sha256": "5b2888bed574068f40c4deecb66bd83cdcf88d18f6b4161da06f302898218af9"
+    },
+    {
+      "bytes": 1577,
+      "path": "plugins/hermes-comercio/contract.py",
+      "sha256": "324e06ed70b9758a01bcff17ba66092fbacd60c4c862f84ed778cad43398b1df"
+    },
+    {
+      "bytes": 67,
+      "path": "plugins/hermes-comercio/dashboard/manifest.json",
+      "sha256": "acb19d58d1d250c03a7bced6924ae9e7432e65e63900b380ce44c155a6dc14ac"
+    },
+    {
+      "bytes": 4076,
+      "path": "plugins/hermes-comercio/dashboard/plugin_api.py",
+      "sha256": "415d59ba98f5c287292f02bc8019d3e0550d50a44a1aac0722935c5abdf0d946"
+    },
+    {
+      "bytes": 175672,
+      "path": "plugins/hermes-comercio/desktop/plugin.js",
+      "sha256": "e637770f7bfd5ff9383f8b9c423bc6a2840b1e751d7a9213cdafabdcf7a1745e"
+    },
+    {
+      "bytes": 13473,
+      "path": "plugins/hermes-comercio/gateway_mobile.py",
+      "sha256": "6eb7cb54133b2f44f214f4676b43d3d98eac08b54dd99fcc8b8b14170a23932d"
+    },
+    {
+      "bytes": 31590,
+      "path": "plugins/hermes-comercio/mobile.py",
+      "sha256": "3b60f2ce3ea8243f1ed66a955fd0e74aeb4ee3b1aaf19b08a6c0b75fdb7db366"
+    },
+    {
+      "bytes": 13704,
+      "path": "plugins/hermes-comercio/mobile_view.js",
+      "sha256": "d844e0f4f1d03373eccf26df516992b0d7de56b324d7c3650f80745b8ab6f508"
+    },
+    {
+      "bytes": 284,
+      "path": "plugins/hermes-comercio/plugin.yaml",
+      "sha256": "c5ba47184e30e2c6244bfb18e603bb0811d86f0130dd2e37c205dc42069b9070"
+    },
+    {
+      "bytes": 2423,
+      "path": "plugins/hermes-comercio/quote.py",
+      "sha256": "e10869c41101b72347b1428d2e66cc07e7b959d8eb9f2517fbbb58a57339b884"
+    },
+    {
+      "bytes": 375,
+      "path": "release/lab/.hermes.md",
+      "sha256": "a9bb424af6aa03b03d2f1fa254794d6e642077cde8d5a0f4364c2e118e34bc93"
+    },
+    {
+      "bytes": 414,
+      "path": "release/lab/INSTALAR.md",
+      "sha256": "9bff8327b075e77fdee11fe5bece0b0238fc054cead9f51d370e143c519d4a80"
+    },
+    {
+      "bytes": 258,
+      "path": "release/lab/README.md",
+      "sha256": "c90e9e9ab0b5332dfdd09fa14d2234b24d85f426c3611f5416d92ea87fe54a7d"
+    },
+    {
+      "bytes": 51427,
+      "path": "sbom.json",
+      "sha256": "f5752c1bc0fa07a9107fa14217ca70e995fe5977a05c70bd5766cfb10213d9fc"
+    },
+    {
+      "bytes": 2194,
+      "path": "scripts/comercio-contract.py",
+      "sha256": "b49e478ea2f9d06ca27cbe3d36b8657fce696243a6a5195309cf295364d6cf48"
+    },
+    {
+      "bytes": 934,
+      "path": "scripts/crear-cajero.py",
+      "sha256": "c0cc1299bdd4a45e1af420479e54f1aad86e5a2f526066b0bfd55fd49da07d89"
+    },
+    {
+      "bytes": 12740,
+      "path": "scripts/desktop-import.mjs",
+      "sha256": "598a1f6983c75192bbaa73e98f8ccd268e506b09f0bc7a0821224c7a272a942b"
+    },
+    {
+      "bytes": 11428,
+      "path": "scripts/field/local-ticket.mjs",
+      "sha256": "0de0ea031c7081b5c43eb8b10148b2192d3406434c9289a7519f6c477f8fa6af"
+    },
+    {
+      "bytes": 958,
+      "path": "scripts/field/ticket.mjs",
+      "sha256": "1e8bb02ea0590c3f17a521d0eca2042af102e0415d162341604766476c684339"
+    },
+    {
+      "bytes": 4900,
+      "path": "scripts/mobile-preview.py",
+      "sha256": "60363810f28edf88114de49f8a31a66b1ca96dc6549e67ae5bed0699be365f63"
+    },
+    {
+      "bytes": 608,
+      "path": "scripts/offline.cjs",
+      "sha256": "12bad30ee84bd3100d0145505897c32bd1bdb72d3864a086caa8a99adbd84093"
+    },
+    {
+      "bytes": 67,
+      "path": "start.sh",
+      "sha256": "8329a51b7a389d66b41ac791e281c54e19a6700102c2cfe1cdf498b3859cf033"
+    },
+    {
+      "bytes": 1068,
+      "path": "tests/hermes/entry/resume.sh",
+      "sha256": "29a8bd1590abf8a34896e22d11627fb36bb74f08e0237c71f39663b687eb3bde"
+    },
+    {
+      "bytes": 4390,
+      "path": "tests/hermes/host/escritorio.py",
+      "sha256": "98996e1ee2c52925dd695365262ee920b199f57501a7ffa009886964ab1b9f29"
+    },
+    {
+      "bytes": 2283,
+      "path": "tests/hermes/mobile/probe.py",
+      "sha256": "3dffc0879027020d1a76979d78fd795ad9a95c54547b2bfcb38e664570967db6"
+    },
+    {
+      "bytes": 340,
+      "path": "tsconfig.base.json",
+      "sha256": "a210d6ac7ef1708e30624826d9078623e390c6ebff41e38a619f518becd9a16d"
+    }
+  ],
+  "format": "hermes-comercio-source-v1",
+  "license": "MIT"
+}

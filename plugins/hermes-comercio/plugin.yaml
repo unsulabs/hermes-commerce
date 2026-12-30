@@ -1,0 +1,12 @@
+name: hermes-comercio
+version: 1.0.0
+description: Local business management for Hermes Commerce
+provides_tools:
+  - comercio_resumen
+  - comercio_proponer
+  - comercio_recibo
+  - comercio_pendientes
+  - comercio_existencias
+  - comercio_informe
+  - comercio_simular
+  - comercio_guia

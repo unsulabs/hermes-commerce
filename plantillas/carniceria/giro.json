@@ -1,0 +1,30 @@
+{
+  "id": "carniceria",
+  "label": "Butcher shop",
+  "version": 1,
+  "units": [
+    "kg",
+    "piece"
+  ],
+  "condition": "fresh",
+  "examples": [
+    {
+      "name": "Beef cut",
+      "unit": "kg"
+    },
+    {
+      "name": "Pack",
+      "unit": "piece"
+    }
+  ],
+  "modules": [
+    "catalog",
+    "inventory",
+    "purchases",
+    "register",
+    "orders",
+    "reports"
+  ],
+  "lotPolicy": "cut",
+  "pricePolicy": "versioned"
+}

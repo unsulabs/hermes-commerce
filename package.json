@@ -1,0 +1,25 @@
+{
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": "26.5.1",
+    "npm": "12.0.2"
+  },
+  "license": "MIT",
+  "name": "hermes-comercio-lab",
+  "packageManager": "npm@12.0.2",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --workspace packages/contracts && npm run build --workspace packages/domain && npm run build --workspace apps/api",
+    "test:install": "bash installer/smoke.sh"
+  },
+  "type": "module",
+  "version": "0.4.0",
+  "workspaces": [
+    "apps/api",
+    "packages/contracts",
+    "packages/domain"
+  ]
+}

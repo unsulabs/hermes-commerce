@@ -1,0 +1,6 @@
+name: hermes-comercio-entrada
+version: 0.1.0
+description: Local release verifier for Hermes Commerce trials
+provides_tools:
+  - comercio_verificar_url
+  - comercio_instalar_url

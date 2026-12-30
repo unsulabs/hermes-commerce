@@ -1,0 +1,1 @@
+{ "extends": "../../tsconfig.base.json", "compilerOptions": { "allowJs":true,"rootDir": "src", "outDir": "dist" }, "include": ["src/**/*.ts","src/register.js","src/commerce-recovery.js","src/commerce-wal.js"] }

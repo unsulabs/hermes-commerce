@@ -1,0 +1,10 @@
+name: comercio
+version: 1.0.0
+description: Hermes Commerce Desktop for local business management
+hermes_requires: ">=1.0.0"
+distribution_owned:
+  - SOUL.md
+  - config.yaml
+  - skills/
+  - plugins/hermes-comercio/
+  - distribution.yaml

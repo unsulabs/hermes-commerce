@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "units": {
+    "money": "MXN cents",
+    "weight": "grams",
+    "piece": "whole pieces",
+    "day": "YYYY-MM-DD America/Mexico_City",
+    "timestamp": "RFC3339 UTC"
+  },
+  "proposal": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "type",
+      "payload",
+      "operationId",
+      "generation"
+    ],
+    "properties": {
+      "type": {
+        "type": "string",
+        "enum": [
+          "group.create",
+          "group.update",
+          "product.create",
+          "product.update",
+          "catalog.stage",
+          "catalog.resolve",
+          "piece.opening",
+          "source.create",
+          "location.create",
+          "product.bind-sources",
+          "inventory.opening",
+          "supplier.save",
+          "purchase.receive",
+          "supplier.pay",
+          "channel.cost",
+          "order.save",
+          "recipe.save",
+          "prepare.confirm",
+          "piece.count",
+          "piece.adjust",
+          "piece.move",
+          "count.record",
+          "count.adjust",
+          "stock.move",
+          "transform.confirm",
+          "register.create",
+          "register.assign",
+          "operator.add",
+          "operator.pair",
+          "routine.save",
+          "operator.revoke",
+          "customer.save",
+          "customer.link",
+          "profile.save",
+          "onboarding.save",
+          "preferences.save",
+          "verifyPayment",
+          "flagSale",
+          "correctSale",
+          "open",
+          "archiveTicket",
+          "fromReading",
+          "saveReview",
+          "capture",
+          "request",
+          "resolve",
+          "move",
+          "close",
+          "sale"
+        ]
+      },
+      "payload": {
+        "type": "object"
+      },
+      "operationId": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "generation": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "expectedVersions": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  }
+}
