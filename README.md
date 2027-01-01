@@ -2,8 +2,9 @@
 
 Run a local inventory and checkout system from Hermes. Sell by weight or by item, track shared stock, receive deliveries and reconcile the cash drawer. The desktop panel handles review and confirmation. The agent can explain totals and prepare changes.
 
-**Public preview · MIT · English**  
-Use sample data while evaluating this build. Live mobile checkout, independent recovery on a second computer and unattended first-time setup have not passed release acceptance. No stable binary is included.
+**Public preview · MIT · English**
+
+Use sample data while evaluating this build. Encrypted recovery passed between independent database clusters on one Mac using a separate storage volume. Physical replacement hardware was not tested. Live mobile checkout and independent first-time setup still need validation. No stable binary is included.
 
 ## Start here
 
