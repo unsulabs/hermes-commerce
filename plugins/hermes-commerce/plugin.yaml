@@ -1,0 +1,8 @@
+name: hermes-commerce
+version: "0.1.0"
+description: Practice checkout, calculate line totals and change, and check stock in an optional local Commerce store.
+requires_hermes: ">=1.1.3"
+provides_tools:
+  - commerce_drawer
+  - commerce_line
+optional_env: [HERMES_COMMERCE_CONNECTION]
