@@ -2,7 +2,9 @@
 
 Run a local inventory and checkout system from Hermes. Sell by weight or by item, track shared stock, receive deliveries and reconcile the cash drawer. The desktop panel handles review and confirmation. The agent can explain totals and prepare changes.
 
-**Public preview · MIT · English**
+**Public preview · MIT · English (default) · [Español](README.es.md)**
+
+Choose **Panel language → Español** at the top of the Commerce panel, even before setup. The panel remembers the choice on this device. For assistant replies, choose **Settings → My preferences → Response language**, then review and confirm. The standalone agent also understands “Háblame en español”. See [how to contribute another language](CONTRIBUTING.md#adding-a-language).
 
 Use sample data while evaluating this build. Encrypted recovery passed between independent database clusters on one Mac using a separate storage volume. Physical replacement hardware was not tested. Live mobile checkout and independent first-time setup still need validation. No stable binary is included.
 
@@ -33,7 +35,7 @@ To evaluate the persistent desktop workflow separately, run `bash start.sh --des
 | Close the day | Compare counted cash with expected cash and inspect outstanding payments. |
 | Try the phone | Follow [Mobile practice](MOBILE.md) to open the interactive register in the official Hermes app. |
 
-Amounts are in Mexican pesos. The API uses integer cents, grams and whole items. The business day follows Mexico City time. The English interface preserves imported names, existing identifiers and original document contents.
+Amounts are in Mexican pesos. The API uses integer cents, grams and whole items. The business day follows Mexico City time. Both languages preserve imported names, existing identifiers and original document contents.
 
 ## Privacy and costs
 

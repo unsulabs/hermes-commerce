@@ -5,9 +5,19 @@ import re
 
 from hermes_sdk import CommandContext, Plugin, ToolCall
 from .practice import _practice
-from .quote import Stop, _safe, _qty
+from .quote import _in_language, _translator, Stop, _safe, _qty
 
 plugin = Plugin()
+_t = _translator(es={
+    "Use a private local owner session.": "Usa una sesión local privada del propietario.",
+    "Usage: /commercestock rice": "Uso: /existencias arroz",
+    "No store configured. See https://github.com/unsulabs/hermes-commerce for full setup.": "Falta conectar el negocio. Consulta https://github.com/unsulabs/hermes-commerce para la instalación completa.",
+    "Verify stock": "Verifica las existencias",
+    "No active product matched.": "No se encontró un producto activo.",
+    "Recorded balances only. Do not add products sharing stock.\n": "Solo saldos registrados. No sumes productos que comparten existencias.\n",
+    "Could not read stock. Check the local Commerce service and pairing.": "No se pudieron leer las existencias. Revisa el servicio local y la vinculación.",
+    " Use /practicepos on a surface with choice prompts.": " Usa /ensayocaja en un cliente con botones de selección."
+})
 
 
 @plugin.command("practicepos", description="Practice a simulated checkout with sample goods in MXN.")
@@ -15,7 +25,7 @@ def practice(ctx: CommandContext, raw_args: str) -> str:
     try:
         return _practice(ctx)
     except Stop as exc:
-        return str(exc) + " Use /practicepos on a surface with choice prompts."
+        return str(exc) + _t(" Use /practicepos on a surface with choice prompts.")
 
 
 def _valid(*values):
@@ -64,13 +74,13 @@ def _checkout(secret):
 @plugin.command("commercestock", description="Look up stock by product name in a paired local store.")
 def stock(ctx: CommandContext, raw_args: str) -> str:
     if ctx.platform not in ("cli", "desktop", "tui"):
-        return "Use a private local owner session."
+        return _t("Use a private local owner session.")
     query = raw_args.strip().casefold()
     if not 1 <= len(query) <= 100:
-        return "Usage: /commercestock rice"
+        return _t("Usage: /commercestock rice")
     secret = ctx.services.secrets.get("HERMES_COMMERCE_CONNECTION")
     if not secret:
-        return "No store configured. See https://github.com/unsulabs/hermes-commerce for full setup."
+        return _t("No store configured. See https://github.com/unsulabs/hermes-commerce for full setup.")
     try:
         checkout = _checkout(secret)
         results = []
@@ -84,9 +94,19 @@ def stock(ctx: CommandContext, raw_args: str) -> str:
             amounts = [row["pieces" if piece else "grams"] for row in checkout["stock"]
                        if row["source"] in p["sources"]]
             known = amounts and len(p["sources"]) == 1 and _valid(*amounts)
-            results.append(_safe(p["name"]) + " · " + (_qty(sum(amounts), piece) if known else "Verify stock"))
+            results.append(_safe(p["name"]) + " · " + (_qty(sum(amounts), piece) if known else _t("Verify stock")))
         if not results:
-            return "No active product matched."
-        return "Recorded balances only. Do not add products sharing stock.\n" + "\n".join(results)
+            return _t("No active product matched.")
+        return _t("Recorded balances only. Do not add products sharing stock.\n") + "\n".join(results)
     except (ValueError, KeyError, TypeError, AttributeError, OSError, http.client.HTTPException):
-        return "Could not read stock. Check the local Commerce service and pairing."
+        return _t("Could not read stock. Check the local Commerce service and pairing.")
+
+
+@plugin.command("ensayocaja", description="Ensayar una venta con productos de ejemplo en MXN.")
+def practice_es(ctx: CommandContext, raw_args: str) -> str:
+    return _in_language("es", practice)(ctx, raw_args)
+
+
+@plugin.command("existencias", description="Consultar las existencias del negocio local por nombre.")
+def stock_es(ctx: CommandContext, raw_args: str) -> str:
+    return _in_language("es", stock)(ctx, raw_args)

@@ -271,7 +271,7 @@ class Channel:
         class Factory:
             for_mobile = self.for_mobile
         register_mobile(self, Factory())
-        return self.commands["cajamovil"](receipt,session_id=self.session,source=self.connection)
+        return self.commands["mobilepos"](receipt,session_id=self.session,source=self.connection)
 
 
 def dispatch(connection, session, resolve_binding, receipt=""):

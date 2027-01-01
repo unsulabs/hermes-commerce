@@ -4,6 +4,8 @@ Practice a sale before opening the shop. Run `/practicepos` in a Hermes session 
 
 Two local tools are available to enabled toolsets. Ask for a cash quote using `commerce_line` (grams or pieces, prices and tender in cents) or reconcile a shift with `commerce_drawer` (integer cents). Neither tool accesses your store.
 
+For Spanish prompts use `/ensayocaja` and, with a paired local store, `/existencias arroz`. The command names choose the language for that request. Calculations and access checks stay the same.
+
 ## Optional stock lookup
 
 In a private owner profile on the same computer as a running [Hermes Commerce installation](https://github.com/unsulabs/hermes-commerce), set the optional Hermes secret `HERMES_COMMERCE_CONNECTION` to the paired device JSON from your own Commerce profile (`comercio.json`, fields `url` and `token`). Use Hermes secret settings. Never paste this value into chat or share it. This bearer credential may grant broader access than lookup. Leave it unset on shared profiles. Update it if the service port or pairing changes.
