@@ -1,6 +1,6 @@
 # Contributing
 
-Use a dedicated development checkout and sample records. Keep interface text, instructions and public documentation in English. Preserve existing command aliases, API fields, migration history and customer-entered names. Include a focused regression check with behavioral changes.
+Use a dedicated development checkout and sample records. Keep English as the default and provide translations in the relevant language catalogs. Preserve existing command aliases, API fields, migration history and customer-entered names. Include a focused regression check with behavioral changes.
 
 ## Build and check
 
@@ -16,6 +16,14 @@ bash scripts/check-recovery.sh
 ```
 
 The mobile probe checks command behavior with simulated choices. Physical-device acceptance is separate. The source manifest describes the distributed snapshot and will differ after intentional edits.
+
+## Adding a language
+
+1. Choose a short language code and native label. In `plugins/hermes-comercio/desktop/plugin.js`, register the locale in `panelLocales` and supply a message table alongside `spanishMessages`. Desktop installs this file by itself. Use `tr` for fixed phrases and `localizedLabels` for static label collections. Missing translations fall back to English. Keep the language selector available before setup.
+2. Preserve spaces, placeholder numbers and meaning, especially in prompts about payments, permissions, missing stock and historical data. Keep wire values, document contents, identifiers, user text and amounts unchanged. Changing the UI locale does not change currency, timezone or business rules.
+3. Add the language to the command catalogs in `mobile.py`, `practice.py` and both copies of `quote.py`. Register local command names with `_in_language` so concurrent users can work in different languages. Keep the original commands available. Extend the launcher language cases, profile instructions and quick start.
+4. The saved assistant language is separate. Extend the response language options and the preferences validator in `apps/api/src/onboarding.js` together with any affected database constraints. No schema changes are needed for English and Spanish.
+5. Exercise first setup, product import, checkout and reconciliation with fictional records. Include a native speaker's review when available. Run `node --test tests/hermes/languages.test.mjs` and the mobile probe above. Document any untranslated surfaces.
 
 ## Release criteria
 

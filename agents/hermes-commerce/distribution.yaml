@@ -1,6 +1,6 @@
 name: hermes-commerce
-version: "0.1.0"
-description: "Check sales, stock counts and cash drawers using figures you provide in chat."
+version: "0.2.0"
+description: "Check sales, stock counts and cash drawers in English or Spanish using figures you provide in chat."
 author: Pablo Meneses
 license: MIT
 marketplace:

@@ -17,6 +17,10 @@ Do not use a shared gateway. Access to a Hermes gateway may grant control over t
 5. Start a session. Send `/commerce` to view the sample catalog, historical lots or register exercise. Send `/practicepos` for direct access to practice checkout. Try 500 g of rice at MX$40 per kilogram. A MX$50 bill should produce MX$30 in change. Only finish the exercise when the total is correct.
 6. Stop Serve first with Control-C and check its status. Then stop the preview process with Control-C. Closing the gateway discards its temporary profile. Remove the test connection from your phone.
 
+## Spanish commands
+
+Use `/comercio` for the historical sample menu, `/ensayocaja` for practice and `/pruebacaja` for the choice test. The Spanish counterpart of `/mobilepos` is `/cajamovil`. Both require the same verified operator binding for live use. Command language is local to that invocation.
+
 ## Limits
 
 The practice selector has been demonstrated on iPhone. Android, camera capture and the English build still require device acceptance. A selected label cannot prove operator identity. The live register command requires a trusted device binding and must stay unavailable without it. Do not connect this preview to a live database.
